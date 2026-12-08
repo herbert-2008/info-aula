@@ -1,0 +1,29 @@
+{
+  "name": "info-aula",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/herbert-2008/info-aula#readme",
+  "bugs": {
+    "url": "https://github.com/herbert-2008/info-aula/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/herbert-2008/info-aula.git"
+  },
+  "license": "ISC",
+  "author": "Herbert Gomes",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "mongodb": "^7.9.0",
+    "nodemon": "^3.1.14"
+  },
+  "devDependencies": {}
+}
